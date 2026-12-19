@@ -251,10 +251,10 @@ jar {
         attributes(attribute_map)
 
         attributes("Implementation-Title": "Galacticraft",
-                "Implementation-Version": "4.0.7",
+                "Implementation-Version": "${mod_version}",
                 "Specification-Title": "Galacticraft",
                 "Specification-Vendor": "TeamGalacticraft",
-                "Specification-Version": "4.0.7",
+                "Specification-Version": "${mod_version}",
                 "Implementation-Vendor": "TeamGalacticraft")
     }
 }
@@ -431,7 +431,7 @@ license {
     header = project.file('etc/HEADER')
     properties {
         company = 'Team Galacticraft'
-        year = '2023' //TODO Up to date later
+        year = '2026'
     }
     ignoreFailures = true
     include '**/*.java'

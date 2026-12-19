@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2023 Team Galacticraft
+ * Copyright (c) 2026 Team Galacticraft
  *
  * Licensed under the MIT license.
  * See LICENSE file in the project root for details.
@@ -217,7 +217,7 @@ public class GalacticraftPlanets
         info.name = GalacticraftPlanets.NAME;
         info.version = Constants.VERSION;
         info.description = "Planets addon for Galacticraft.";
-        info.authorList = Arrays.asList("micdoodle8", "radfast", "EzerArch", "fishtaco", "SpaceViking", "SteveKunG");
+        info.authorList = Arrays.asList("micdoodle8", "radfast", "EzerArch", "fishtaco", "SpaceViking", "SteveKunG", "ROMVoid95");
         info.logoFile = "assets/galacticraftplanets/planets-logo.png";
     }
 }
